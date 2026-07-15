@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#0b0c10"/>
+  <circle cx="240" cy="220" r="120" fill="#c5a059" opacity="0.8"/>
+  <circle cx="560" cy="220" r="120" fill="#1f2833" stroke="#c5a059" stroke-width="6"/>
+  <path d="M220 380c80-70 180-70 260 0" stroke="#f4d06f" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <text x="400" y="520" text-anchor="middle" font-family="Arial" font-size="36" fill="#f5f5f5">Prestasi Anggota</text>
+</svg>

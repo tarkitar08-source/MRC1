@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#0b0c10"/>
+  <rect x="110" y="140" width="580" height="320" rx="30" fill="#1f2833" stroke="#c5a059" stroke-width="4"/>
+  <rect x="180" y="220" width="170" height="110" rx="16" fill="#111827" stroke="#ffffff" stroke-width="3"/>
+  <rect x="420" y="220" width="170" height="110" rx="16" fill="#111827" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="260" cy="275" r="36" fill="#c5a059"/>
+  <circle cx="500" cy="275" r="36" fill="#c5a059"/>
+  <path d="M220 360h360" stroke="#f4d06f" stroke-width="10" stroke-linecap="round"/>
+  <text x="400" y="520" text-anchor="middle" font-family="Arial" font-size="36" fill="#f5f5f5">Project Tim</text>
+</svg>

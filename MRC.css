@@ -1,0 +1,402 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+    background-color: #0b0c10;
+    color: #eeeeee;
+    overflow-x: hidden;
+}
+
+/* Helper Class for Interactivity */
+.hidden {
+    display: none !important;
+}
+
+/* Hero Section (Layer Awal) */
+.hero-layer {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(circle at center, #1f2833 0%, #0b0c10 100%);
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #c5a059; /* Warna aksen emas/warm, bukan neon */
+    margin-bottom: 40px;
+    max-width: 600px;
+}
+
+/* Logo Placeholder */
+.logo-container {
+    margin-bottom: 30px;
+}
+
+.main-logo {
+    width: 150px;
+    height: 150px;
+    background-color: #1f2833;
+    border: 2px solid #c5a059;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: #ffffff;
+}
+
+/* Buttons (Solid & Elegant) */
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+    border-radius: 999px;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background-color: #c5a059;
+    color: #0b0c10;
+}
+
+.btn-primary:hover {
+    background-color: #a38140;
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #c5a059;
+    border: 1px solid #c5a059;
+}
+
+.btn-secondary:hover {
+    background: rgba(197, 160, 89, 0.12);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Form Layer (Tampilan setelah klik Gabung) */
+.form-layer {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0b0c10;
+    padding: 20px;
+}
+
+.form-container {
+    background-color: #1f2833;
+    padding: 40px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+    border-top: 4px solid #c5a059;
+}
+
+.btn-back {
+    background: none;
+    border: none;
+    color: #c5a059;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.form-container h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.form-container p {
+    color: #999;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #eeeeee;
+    font-size: 0.9rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    background-color: #0b0c10;
+    border: 1px solid #45526c;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #c5a059;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: #25d366; /* Warna hijau WhatsApp resmi standar */
+    color: #fff;
+    padding: 14px;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Main Content (Aktivitas) */
+.main-content {
+    padding: 80px 10%;
+    background-color: #0b0c10;
+}
+
+.section-title h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.section-title .line {
+    width: 80px;
+    height: 4px;
+    background-color: #c5a059;
+    margin-bottom: 50px;
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.event-card {
+    background-color: #1f2833;
+    display: flex;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+.event-date {
+    background-color: #c5a059;
+    color: #1f2833;
+    font-weight: bold;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 80px;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.event-details {
+    padding: 20px;
+}
+
+.event-details h3 {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    color: #ffffff;
+}
+
+.event-details p {
+    color: #999;
+    font-size: 0.95rem;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #0b0c10;
+    border-top: 1px solid #1f2833;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .hero-content h1 { font-size: 2.2rem; }
+    .main-content { padding: 50px 5%; }
+    .hero-actions { flex-direction: column; align-items: center; }
+}
+/* Pengaturan Khusus untuk Gambar Logo MRC */
+.mrc-logo-img {
+    width: 220px;         /* Ukuran ideal untuk layar laptop */
+    height: auto;
+    border-radius: 50%;   /* Membuatnya melingkar sempurna mengikuti bentuk logo */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5); /* Efek bayangan halus agar lebih hidup */
+    border: 3px solid #c5a059; /* Bingkai tipis warna emas senada dengan aksen web */
+    transition: transform 0.3s ease;
+}
+
+/* Efek interaktif saat logo didekati kursor */
+.mrc-logo-img:hover {
+    transform: scale(1.05); /* Sedikit membesar saat di-hover */
+}
+
+/* Responsif: Menyesuaikan ukuran logo jika dibuka di HP */
+@media (max-width: 768px) {
+    .mrc-logo-img {
+        width: 160px;     /* Ukuran sedikit lebih kecil agar pas di layar HP */
+    }
+}
+
+/* Galeri */
+.gallery-page {
+    background: linear-gradient(135deg, #0b0c10 0%, #1f2833 100%);
+    color: #eeeeee;
+    min-height: 100vh;
+}
+
+.gallery-header {
+    padding: 80px 10% 30px;
+    text-align: center;
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #c5a059;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.gallery-header h1 {
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+}
+
+.gallery-header p {
+    color: #cfcfcf;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.gallery-back {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #c5a059;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.gallery-back:hover {
+    color: #ffffff;
+}
+
+.gallery-main {
+    padding: 0 10% 80px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.gallery-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    background: #111827;
+    border: 1px solid rgba(197, 160, 89, 0.3);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+}
+
+.gallery-card img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-card:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 20px;
+    background: linear-gradient(transparent, rgba(11, 12, 16, 0.95));
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+}
+
+.gallery-card:hover .gallery-overlay {
+    transform: translateY(0);
+}
+
+.gallery-overlay h3 {
+    margin-bottom: 6px;
+    color: #ffffff;
+}
+
+.gallery-overlay p {
+    color: #d8d8d8;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+    .gallery-header { padding: 60px 5% 24px; }
+    .gallery-main { padding: 0 5% 60px; }
+    .gallery-header h1 { font-size: 1.8rem; }
+}
